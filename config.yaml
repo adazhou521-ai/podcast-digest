@@ -1,0 +1,15 @@
+podcasts:
+  deyi-wangxing:
+    name: 得意忘形播客
+    rss: https://feed.xyzfm.space/klaak6nmc3ux
+  huberman-lab:
+    name: Huberman Lab
+    rss: https://feeds.megaphone.fm/hubermanlab
+    youtube_channel: https://www.youtube.com/@hubaboratorylab
+  lex-fridman:
+    name: Lex Fridman Podcast
+    rss: https://lexfridman.com/feed/podcast/
+    youtube_channel: https://www.youtube.com/@lexfridman
+  tboy:
+    name: The Best One Yet (TBOY)
+    rss: https://feeds.acast.com/public/shows/69545da8cb029db7575279fc
